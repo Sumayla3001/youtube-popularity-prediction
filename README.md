@@ -131,7 +131,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app opens at http://localhost:8501.
 
 **To retrain the model or run the notebooks**, first download `USvideos.csv` into `data/raw/` (see [`data/README.md`](data/README.md)), then:
 
